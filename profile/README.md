@@ -14,6 +14,9 @@ Herramientas Python para datos confiables: diffs de JSON Schema con sugerencia s
 - [jsonmask](https://github.com/buhozurdo/jsonmask)
   - Enmascarado/redacción de datos sensibles en dicts/JSON/logs. Reglas por path/regex/entropía, integración con logging, CLI y presets para PII.
 
+- [fhir-lite](https://github.com/buhozurdo/fhir-lite)
+  - Biblioteca de Python ultraligera y sin dependencias, diseñada para analizar, modificar, validar y convertir recursos médicos bajo el estándar **HL7 FHIR (Fast Healthcare Interoperability Resources)**.
+
 ## Misión
 
 Construir utilidades pequeñas, bien probadas y documentadas que faciliten:
