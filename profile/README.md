@@ -1,6 +1,9 @@
 # Búho Zurdo
 
-Herramientas Python para datos confiables: diffs de JSON Schema con sugerencia semver y masking/redacción de PII listo para producción.
+> Nuestra obsesión no es el hype, es la sanidad
+
+Ingeniería de precisión para sistemas donde fallar no es opción.
+Construimos soluciones de software confiables, auditables y deterministas para industrias reguladas.
 
 - 🐍 Stack: Python
 - 📍 Puerto Vallarta, MX
@@ -8,11 +11,29 @@ Herramientas Python para datos confiables: diffs de JSON Schema con sugerencia s
 
 ## Proyectos
 
-- [jsonschema-changelog](https://github.com/buhozurdo/jsonschema-changelog)
-  - Genera changelogs legibles y sugiere bump semver (major/minor/patch) desde el diff entre dos JSON Schema. Salida en Markdown y JSON, ideal para CI/CD.
+- [ai-rag-common-framework](https://github.com/buhozurdo/ai-rag-common-framework)
+  - Un framework de Python modular y sin elementos superfluos, diseñado para crear pipelines de RAG listos para producción, servidores basados ​​en el Model Context Protocol (MCP 2.x) y microservicios de IA.
+
+- [android-as-a-tool](https://github.com/buhozurdo/android-as-a-tool)
+  - Control universal de Android para agentes de IA mediante el Model Context Protocol (MCP) y ADB. Incluye compresión de la interfaz de usuario para optimizar el uso de tokens, mecanismos de protección contra SSRF y evaluaciones automatizadas.
+
+- [fhir-lite](https://github.com/buhozurdo/fhir-lite)
+  - Biblioteca de Python ultraligera y sin dependencias, diseñada para analizar, modificar, validar y convertir recursos médicos bajo el estándar **HL7 FHIR (Fast Healthcare Interoperability Resources)**.
 
 - [jsonmask](https://github.com/buhozurdo/jsonmask)
   - Enmascarado/redacción de datos sensibles en dicts/JSON/logs. Reglas por path/regex/entropía, integración con logging, CLI y presets para PII.
+
+- [jsonschema-changelog](https://github.com/buhozurdo/jsonschema-changelog)
+  - Diffs semánticos para JSON Schemas con sugerencia de versionado semver (major/minor/patch) para CI/CD.
+
+- [rule-engine-mini](https://github.com/buhozurdo/rule-engine-mini)
+  - Motor de reglas de negocio determinista basado en AST, implementado en Python puro. Sin `eval()`, sin dependencias, latencia inferior al microsegundo, JSON Logic seguro y protección contra ataques de denegación de servicio (**DoS**).
+
+- [fhir-lite](https://github.com/buhozurdo/fhir-lite)
+  - Biblioteca de Python ultraligera y sin dependencias, diseñada para analizar, modificar, validar y convertir recursos médicos bajo el estándar **HL7 FHIR (Fast Healthcare Interoperability Resources)**.
+
+- [tezca](https://github.com/buhozurdo/tezca)
+  - Registro de auditoría sellado criptográficamente para agentes de IA y ejecución de herramientas mediante LLM (conforme a la Ley de IA de la UE y a la norma SOC2).
 
 - [fhir-lite](https://github.com/buhozurdo/fhir-lite)
   - Biblioteca de Python ultraligera y sin dependencias, diseñada para analizar, modificar, validar y convertir recursos médicos bajo el estándar **HL7 FHIR (Fast Healthcare Interoperability Resources)**.
@@ -22,11 +43,6 @@ Herramientas Python para datos confiables: diffs de JSON Schema con sugerencia s
 Construir utilidades pequeñas, bien probadas y documentadas que faciliten:
 - Gobernanza de contratos de datos (schemas) y versionado responsable.
 - Observabilidad y seguridad de información (PII) en pipelines y aplicaciones.
-
-## Roadmap breve
-
-- jsonschema-changelog: soporte para `oneOf/anyOf/allOf`, `$ref`, y reglas de compatibilidad más ricas.
-- jsonmask: presets ampliados, integración con `structlog/Loguru` y JSONPath completo.
 
 ## Cómo contribuir
 
